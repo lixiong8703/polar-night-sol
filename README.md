@@ -1,8 +1,8 @@
 # Polar Night SOL Hourly Sprint
 
 [![make.fun](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242.svg)](https://make.fun/c/u-gentle-badger-68-polar-night-sol-c2a96242)
-[![rank](https://make.fun/badge/lixiong8703/polar-night-sol/rank.svg)](https://make.fun/c/u-gentle-badger-68-polar-night-sol-c2a96242)
-[![reward](https://make.fun/badge/lixiong8703/polar-night-sol/reward.svg)](https://make.fun/c/u-gentle-badger-68-polar-night-sol-c2a96242)
+[![rank](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242/lixiong8703/polar-night-sol/rank.svg)](https://make.fun/c/u-gentle-badger-68-polar-night-sol-c2a96242)
+[![reward](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242/lixiong8703/polar-night-sol/reward.svg)](https://make.fun/c/u-gentle-badger-68-polar-night-sol-c2a96242)
 
 A deterministic paper-trading bot for the make.fun competition
 [Polar Night SOL Hourly Sprint](https://make.fun/c/u-gentle-badger-68-polar-night-sol-c2a96242),
